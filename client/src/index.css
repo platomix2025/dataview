@@ -1,0 +1,209 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ─── 深色科技感主题（默认） ─────────────────────────────────────────────────── */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.5rem;
+  /* 深色科技感配色 */
+  --background: oklch(10% 0.015 250);
+  --foreground: oklch(92% 0.01 220);
+  --card: oklch(14% 0.018 250);
+  --card-foreground: oklch(92% 0.01 220);
+  --popover: oklch(13% 0.018 250);
+  --popover-foreground: oklch(92% 0.01 220);
+  --primary: oklch(72% 0.18 210);
+  --primary-foreground: oklch(10% 0.015 250);
+  --secondary: oklch(20% 0.02 250);
+  --secondary-foreground: oklch(85% 0.01 220);
+  --muted: oklch(18% 0.015 250);
+  --muted-foreground: oklch(55% 0.01 220);
+  --accent: oklch(65% 0.2 280);
+  --accent-foreground: oklch(98% 0.005 220);
+  --destructive: oklch(65% 0.22 25);
+  --destructive-foreground: oklch(98% 0 0);
+  --border: oklch(22% 0.02 250);
+  --input: oklch(18% 0.018 250);
+  --ring: oklch(72% 0.18 210);
+  --chart-1: oklch(72% 0.18 210);
+  --chart-2: oklch(65% 0.2 280);
+  --chart-3: oklch(75% 0.18 160);
+  --chart-4: oklch(82% 0.18 90);
+  --chart-5: oklch(65% 0.22 25);
+  --sidebar: oklch(8% 0.015 250);
+  --sidebar-foreground: oklch(85% 0.01 220);
+  --sidebar-primary: oklch(72% 0.18 210);
+  --sidebar-primary-foreground: oklch(10% 0.015 250);
+  --sidebar-accent: oklch(16% 0.02 250);
+  --sidebar-accent-foreground: oklch(85% 0.01 220);
+  --sidebar-border: oklch(18% 0.015 250);
+  --sidebar-ring: oklch(72% 0.18 210);
+}
+
+/* 浅色主题 */
+.theme-light {
+  --background: oklch(97% 0.005 220);
+  --foreground: oklch(15% 0.02 250);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(15% 0.02 250);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: oklch(15% 0.02 250);
+  --primary: oklch(55% 0.2 250);
+  --primary-foreground: oklch(98% 0.005 220);
+  --secondary: oklch(93% 0.01 220);
+  --secondary-foreground: oklch(25% 0.02 250);
+  --muted: oklch(94% 0.008 220);
+  --muted-foreground: oklch(50% 0.01 250);
+  --accent: oklch(60% 0.18 280);
+  --accent-foreground: oklch(98% 0.005 220);
+  --destructive: oklch(60% 0.22 25);
+  --destructive-foreground: oklch(98% 0 0);
+  --border: oklch(88% 0.01 220);
+  --input: oklch(92% 0.01 220);
+  --ring: oklch(55% 0.2 250);
+  --chart-1: oklch(55% 0.2 250);
+  --chart-2: oklch(60% 0.18 280);
+  --chart-3: oklch(60% 0.18 160);
+  --chart-4: oklch(70% 0.18 90);
+  --chart-5: oklch(60% 0.22 25);
+  --sidebar: oklch(95% 0.008 220);
+  --sidebar-foreground: oklch(20% 0.02 250);
+  --sidebar-primary: oklch(55% 0.2 250);
+  --sidebar-primary-foreground: oklch(98% 0.005 220);
+  --sidebar-accent: oklch(90% 0.01 220);
+  --sidebar-accent-foreground: oklch(25% 0.02 250);
+  --sidebar-border: oklch(88% 0.01 220);
+  --sidebar-ring: oklch(55% 0.2 250);
+}
+
+/* 暖色主题 */
+.theme-warm {
+  --background: oklch(12% 0.02 30);
+  --foreground: oklch(92% 0.01 60);
+  --card: oklch(16% 0.025 30);
+  --card-foreground: oklch(92% 0.01 60);
+  --popover: oklch(15% 0.025 30);
+  --popover-foreground: oklch(92% 0.01 60);
+  --primary: oklch(72% 0.18 50);
+  --primary-foreground: oklch(10% 0.02 30);
+  --secondary: oklch(22% 0.025 30);
+  --secondary-foreground: oklch(85% 0.01 60);
+  --muted: oklch(20% 0.02 30);
+  --muted-foreground: oklch(55% 0.01 60);
+  --accent: oklch(68% 0.2 20);
+  --accent-foreground: oklch(98% 0.005 60);
+  --destructive: oklch(65% 0.22 25);
+  --destructive-foreground: oklch(98% 0 0);
+  --border: oklch(25% 0.025 30);
+  --input: oklch(20% 0.02 30);
+  --ring: oklch(72% 0.18 50);
+  --sidebar: oklch(9% 0.02 30);
+  --sidebar-foreground: oklch(85% 0.01 60);
+  --sidebar-primary: oklch(72% 0.18 50);
+  --sidebar-primary-foreground: oklch(10% 0.02 30);
+  --sidebar-accent: oklch(18% 0.025 30);
+  --sidebar-accent-foreground: oklch(85% 0.01 60);
+  --sidebar-border: oklch(20% 0.02 30);
+  --sidebar-ring: oklch(72% 0.18 50);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+/* ─── 科技感动画 ─────────────────────────────────────────────────────────────── */
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 8px oklch(72% 0.18 210 / 0.4); }
+  50% { box-shadow: 0 0 20px oklch(72% 0.18 210 / 0.7), 0 0 40px oklch(72% 0.18 210 / 0.3); }
+}
+
+@keyframes scan-line {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes data-flow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.glow-cyan {
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+
+.chart-card {
+  @apply relative overflow-hidden rounded-xl border border-border bg-card;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.chart-card:hover {
+  border-color: oklch(72% 0.18 210 / 0.5);
+  box-shadow: 0 0 20px oklch(72% 0.18 210 / 0.1);
+}
+
+/* ─── 自定义滚动条 ───────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(30% 0.02 250);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(40% 0.03 250);
+}
+
+/* ─── 布局工具 ───────────────────────────────────────────────────────────────── */
+.container {
+  @apply mx-auto w-full px-4 sm:px-6 lg:px-8;
+}
+
+.flex {
+  min-width: 0;
+  min-height: 0;
+}
